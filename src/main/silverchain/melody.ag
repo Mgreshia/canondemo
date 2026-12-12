@@ -1,0 +1,14 @@
+com.example.music.Melody {
+  void
+    (
+      ( D()      | FSharp() | A()      )[4] // Repeat D, F# or A four times
+      ( A()      | CSharp() | E()      )[4]
+      ( B()      | D()      | FSharp() )[4]
+      ( FSharp() | A()      | CSharp() )[4]
+      ( G()      | B()      | D()      )[4]
+      ( D()      | FSharp() | A()      )[4]
+      ( G()      | B()      | D()      )[4]
+      ( A()      | CSharp() | E()      )[4]
+    )+
+    play(); // Play melody
+}
